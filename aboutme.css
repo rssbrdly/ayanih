@@ -10,12 +10,12 @@
 }
 
 :root {
-    /* Soft Blue & Pastel Pink Color Palette */
-    --bg-color: #f0f8ff;       /* Very Light Blue/Alice Blue for main background */
-    --second-bg-color: #e6f7ff; /* Lighter Blue for sections/cards */
-    --text-color: #333333;     /* Dark Gray for main text */
-    --main-color: #87ceeb;     /* Sky Blue/Light Blue Accent */
-    --accent-color: #ffb6c1;   /* Light Pink for highlights */
+  
+    --bg-color: #f0f8ff;      
+    --second-bg-color: #e6f7ff; 
+    --text-color: #333333; 
+    --main-color: #87ceeb;  
+    --accent-color: #ffb6c1; 
 }
 
 html {
@@ -28,14 +28,14 @@ body {
     color: var(--text-color);
 }
 
-/* 1. Header/Navigation Styling */
+
 .header {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     padding: 2rem 9%;
-    /* Soft pastel blue header with slight transparency */
+  
     background: rgba(193, 225, 255, 0.95);
     backdrop-filter: blur(5px);
     display: flex;
@@ -64,9 +64,6 @@ body {
     border-bottom: 2px solid var(--accent-color);
 }
 
-/* 2. About Me Section Styling */
-
-/* Use a section class specific to the "About Me" page */
 .about-me-section {
     min-height: 100vh;
     padding: 10rem 9% 4rem;
@@ -98,23 +95,23 @@ body {
     margin: 0 auto;
 }
 
-/* Image and Background Styling */
+
 .about-img-box {
     position: relative;
-    /* Optional: Use a slightly rounded box for the image container */
+   
     border-radius: 20px;
     padding: 20px;
-    background: var(--second-bg-color); /* Lighter blue card background */
+    background: var(--second-bg-color); 
     box-shadow: 0 10px 30px rgba(135, 206, 235, 0.3);
 }
 
 .about-img-box img {
-    width: 350px; /* Specific width */
+    width: 350px; 
     height: 350px;
     object-fit: cover;
     border-radius: 15px;
-    border: 5px solid var(--accent-color); /* Light Pink Border */
-    box-shadow: 0 0 15px rgba(255, 182, 193, 0.5); /* Soft pink glow */
+    border: 5px solid var(--accent-color); 
+    box-shadow: 0 0 15px rgba(255, 182, 193, 0.5);
     transition: transform 0.5s ease;
 }
 
@@ -122,7 +119,6 @@ body {
     transform: scale(1.03);
 }
 
-/* Text Content Styling */
 .about-content {
     text-align: center;
     max-width: 700px;
@@ -140,14 +136,13 @@ body {
     color: #555;
     margin-bottom: 2.5rem;
     padding: 0 2rem;
-    /* Soft border/box effect for the paragraph */
+ 
     background: rgba(255, 255, 255, 0.7);
     padding: 20px;
     border-radius: 10px;
     border-left: 5px solid var(--accent-color);
 }
 
-/* Social Icons (if any) */
 .social-icons {
     margin-top: 2rem;
 }
@@ -158,22 +153,20 @@ body {
     align-items: center;
     width: 4.5rem;
     height: 4.5rem;
-    background: var(--accent-color); /* Light Pink Background */
+    background: var(--accent-color); 
     border-radius: 50%;
     font-size: 2.2rem;
-    color: white; /* White icons */
+    color: white;
     margin: 0 1rem;
     transition: .5s ease;
     box-shadow: 0 0 10px rgba(255, 182, 193, 0.7);
 }
 
 .social-icons a:hover {
-    background: var(--main-color); /* Sky Blue hover */
+    background: var(--main-color); 
     box-shadow: 0 0 1.5rem var(--main-color);
     transform: translateY(-5px) scale(1.1);
 }
-
-/* 3. Media Queries (Responsiveness) */
 
 @media (max-width: 1200px) {
     html {
@@ -220,4 +213,5 @@ body {
     .about-content h2 {
         font-size: 2.5rem;
     }
+
 }
